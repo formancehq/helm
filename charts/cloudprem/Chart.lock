@@ -4,7 +4,7 @@ dependencies:
   version: 0.1.0
 - name: membership
   repository: file://../membership
-  version: 3.12.0
+  version: 3.13.0
 - name: portal
   repository: file://../portal
   version: 5.5.0
@@ -17,5 +17,5 @@ dependencies:
 - name: console
   repository: file://../console
   version: 0.1.0
-digest: sha256:cc1797027713b33799f80b5fd1183e74e946a4d7c2ce02542c1e77bea9684d2a
-generated: "2026-11-26T15:00:06.000000+01:00"
+digest: sha256:f58b5a3ffc7c91e7a2126c037f0d1de77437fad6d0ca95403ac8b35c67278c0f
+generated: "2026-12-01T09:45:15.280959+01:00"
