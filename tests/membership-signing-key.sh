@@ -102,9 +102,11 @@ for chart in membership cloudprem formance; do
   "${render[@]}" "${signing_secret[@]}" --set "$crypto_prefix.existingSecret=render-test-crypto-key" \
     --set "$crypto_prefix.key=cookie.key" --set-file "$crypto_prefix.value=$test_dir/crypto.key" >"$test_dir/output.yaml"
   assert_secret_env Deployment membership CRYPTO_KEY render-test-crypto-key cookie.key
-  yq -s -e '
+  # The image tag defaults to the membership chart appVersion.
+  membership_app_version=$(yq -r '.appVersion' charts/membership/Chart.yaml)
+  yq -s -e --arg image "ghcr.io/formancehq/membership:$membership_app_version" '
     [.[] | select(.kind == "Deployment") | .spec.template.spec.containers[]
-     | select(.name == "membership") | .image] == ["ghcr.io/formancehq/membership:v2.8.2"]
+     | select(.name == "membership") | .image] == [$image]
   ' "$test_dir/output.yaml" >/dev/null
 
   expect_failure 'config.auth.cryptoKey.key is required' "${render[@]}" \
