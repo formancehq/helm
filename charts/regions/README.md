@@ -1,6 +1,6 @@
 # Formance regions Helm chart
 
-![Version: 3.28.1](https://img.shields.io/badge/Version-3.28.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: latest](https://img.shields.io/badge/AppVersion-latest-informational?style=flat-square)
+![Version: 3.29.0](https://img.shields.io/badge/Version-3.29.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: latest](https://img.shields.io/badge/AppVersion-latest-informational?style=flat-square)
 Formance Private Regions Helm Chart
 
 ## Requirements
@@ -24,6 +24,10 @@ Formance Private Regions Helm Chart
 * <https://github.com/formancehq/helm/tree/main/charts/regions>
 
 ## Migration
+
+#### Ledger image v3.0.0-rc.5
+
+The implicit Ledger image and the `v4.0-beta` Stack profile now default to RC.5. Upgrading to this chart restarts every Ledger cluster that does not pin its own image tag on RC.5. Complete the RC.4 to RC.5 operator and CRD migration below first, and pin `ledger-operator.ledgerImage.tag` to `v3.0.0-rc.4` on clusters that you are not ready to stop yet.
 
 #### Ledger v3.0.0-rc.4 to rc.5
 
@@ -112,7 +116,7 @@ Then configure it through the `global.licence.token` and `global.licence.cluster
 | agent.server.tls.insecureSkipVerify | bool | `true` |  |
 | fullnameOverride | string | `""` |  |
 | ledger-operator.image.tag | string | `"v3.0.0-rc.5"` |  |
-| ledger-operator.ledgerImage.tag | string | `"v3.0.0-rc.4"` |  |
+| ledger-operator.ledgerImage.tag | string | `"v3.0.0-rc.5"` |  |
 | nameOverride | string | `""` |  |
 | operator.fullnameOverride | string | `"operator"` |  |
 | operator.image.repository | string | `"ghcr.io/formancehq/operator"` |  |
@@ -189,7 +193,7 @@ Then configure it through the `global.licence.token` and `global.licence.cluster
 | versions.files."v4.0-beta".auth | string | `"v2.6.3"` |  |
 | versions.files."v4.0-beta".connectivity | string | `"v1.0.0-beta.6"` |  |
 | versions.files."v4.0-beta".gateway | string | `"v2.5.0"` |  |
-| versions.files."v4.0-beta".ledger | string | `"v3.0.0-rc.4"` |  |
+| versions.files."v4.0-beta".ledger | string | `"v3.0.0-rc.5"` |  |
 | versions.files."v4.0-beta".stargate | string | `"v2.2.4"` |  |
 | versions.files.default.auth | string | `"v0.4.4"` |  |
 | versions.files.default.gateway | string | `"v2.0.18"` |  |
