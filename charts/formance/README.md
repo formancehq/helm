@@ -1,6 +1,6 @@
 # formance
 
-![Version: 3.24.0](https://img.shields.io/badge/Version-3.24.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: latest](https://img.shields.io/badge/AppVersion-latest-informational?style=flat-square)
+![Version: 3.25.0](https://img.shields.io/badge/Version-3.25.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: latest](https://img.shields.io/badge/AppVersion-latest-informational?style=flat-square)
 
 Formance Platform - Unified Helm Chart
 
@@ -321,7 +321,7 @@ Kubernetes: `>=1.14.0-0`
 | cloudprem.membership.dex.envVars | list | `[]` | Dex additional environment variables |
 | cloudprem.membership.dex.image.pullPolicy | string | `"IfNotPresent"` | image pull policy |
 | cloudprem.membership.dex.image.repository | string | `"ghcr.io/formancehq/dex"` | image repository |
-| cloudprem.membership.dex.image.tag | string | `"v2.0.0"` | image tag |
+| cloudprem.membership.dex.image.tag | string | `"v2.14.0"` | image tag |
 | cloudprem.membership.dex.ingress.annotations | object | `{}` | Dex ingress annotations |
 | cloudprem.membership.dex.ingress.className | string | `""` | Dex ingress class name |
 | cloudprem.membership.dex.ingress.enabled | bool | `true` | Dex ingress enabled |

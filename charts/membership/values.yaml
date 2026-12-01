@@ -734,7 +734,7 @@ dex:
     pullPolicy: IfNotPresent
     # -- image tag
     # @section -- Dex configuration
-    tag: "v2.0.0"
+    tag: "v2.14.0"
 
   ingress:
     # -- Dex ingress enabled
