@@ -87,14 +87,14 @@ operator:
   operator-crds:
     create: false
 
-# Run the RC.5 operator while keeping the implicit Ledger image on RC.4.
-# Cluster image tags are advanced individually after the operator and CRDs migrate.
+# Pin both image tags to the ledger-operator chart release (Ledger images are gated by operator release).
+# Keep explicit release tags until the upstream chart defaults are versioned.
 ledger-operator:
   image:
     tag: "v3.0.0-rc.5"
 
   ledgerImage:
-    tag: "v3.0.0-rc.4"
+    tag: "v3.0.0-rc.5"
 
 agent:
   enabled: false
@@ -202,7 +202,7 @@ versions:
       auth: v2.6.3
       connectivity: v1.0.0-beta.6
       gateway: v2.5.0
-      ledger: v3.0.0-rc.4
+      ledger: v3.0.0-rc.5
       stargate: v2.2.4
 
 settings: {}
