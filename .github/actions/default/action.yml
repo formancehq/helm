@@ -4,6 +4,10 @@ inputs:
   token:
     description: 'A Github PAT'
     required: true
+  shell:
+    description: 'Flake dev shell to load (devShells.<system>.<shell>)'
+    required: false
+    default: 'default'
 runs:
   using: composite
   steps:
@@ -11,7 +15,7 @@ runs:
       uses: cachix/install-nix-action@v32
     - name: Load dependencies
       shell: bash
-      run: nix develop --install
+      run: nix develop .#${{ inputs.shell }} --impure --command true
     - uses: namespacelabs/nscloud-cache-action@v1
       with:
         path: |
