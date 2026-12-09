@@ -4,9 +4,9 @@ dependencies:
   version: 18.12.31
 - name: regions
   repository: file://../regions
-  version: 3.29.0
+  version: 3.30.0
 - name: cloudprem
   repository: file://../cloudprem
   version: 6.16.0
-digest: sha256:44171ab2b929ed62f3630f1daf4bbb8b28f9520ad91ab8b674a305e2361639f2
+digest: sha256:c85062694414aaf739b0a4d6b0a24ecfbf64ad0911802e44c3c476b085b74f98
 generated: "2026-12-02T12:42:35.945342241+01:00"

@@ -1,6 +1,6 @@
 # Formance regions Helm chart
 
-![Version: 3.29.0](https://img.shields.io/badge/Version-3.29.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: latest](https://img.shields.io/badge/AppVersion-latest-informational?style=flat-square)
+![Version: 3.30.0](https://img.shields.io/badge/Version-3.30.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: latest](https://img.shields.io/badge/AppVersion-latest-informational?style=flat-square)
 Formance Private Regions Helm Chart
 
 ## Requirements
@@ -10,7 +10,7 @@ Formance Private Regions Helm Chart
 | file://../agent | agent | 2.X |
 | file://../core | core | 1.X |
 | oci://ghcr.io/formancehq/helm | connectivity-operator | 1.0.0-beta.6 |
-| oci://ghcr.io/formancehq/helm | ledger-operator | 3.0.0-rc.5 |
+| oci://ghcr.io/formancehq/helm | ledger-operator | 3.0.0-rc.6 |
 | oci://ghcr.io/formancehq/helm | operator | 3.X |
 
 ## Maintainers
@@ -24,6 +24,10 @@ Formance Private Regions Helm Chart
 * <https://github.com/formancehq/helm/tree/main/charts/regions>
 
 ## Migration
+
+#### Ledger Operator v3.0.0-rc.6 (regions 3.30.0)
+
+Install the RC.6 Operator before upgrading Ledger clusters. The default Ledger image and the `v4.0-beta` Stack profile still use RC.5. Schedule downtime for each cluster before advancing it to RC.6. Drain all RC.5 voters, keep their WAL and data volumes, and stop all RC.5 servers before starting any RC.6 server. Finish active restores before the upgrade because RC.6 removes `RestoreService.ValidateRestore`. Keep a verified RC.5 recovery point. See the [Ledger upgrade notes](https://github.com/formancehq/ledger/releases/tag/v3.0.0-rc.6#upgrade-notes).
 
 #### Ledger image v3.0.0-rc.5 (regions 3.29.0)
 
@@ -115,7 +119,7 @@ Then configure it through the `global.licence.token` and `global.licence.cluster
 | agent.server.tls.enabled | bool | `true` |  |
 | agent.server.tls.insecureSkipVerify | bool | `true` |  |
 | fullnameOverride | string | `""` |  |
-| ledger-operator.image.tag | string | `"v3.0.0-rc.5"` |  |
+| ledger-operator.image.tag | string | `"v3.0.0-rc.6"` |  |
 | ledger-operator.ledgerImage.tag | string | `"v3.0.0-rc.5"` |  |
 | nameOverride | string | `""` |  |
 | operator.fullnameOverride | string | `"operator"` |  |
