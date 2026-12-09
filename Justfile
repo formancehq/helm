@@ -42,7 +42,7 @@ helm-schema path='':
   helm schema -input {{path}}/values.yaml -output {{path}}/values.schema.json
   
 helm-docs:
-  go run github.com/norwoodj/helm-docs/cmd/helm-docs@v1.14 --chart-search-root=charts --document-dependency-values --skip-version-footer
+  helm-docs --chart-search-root=charts --document-dependency-values --skip-version-footer
 
 helm-all package="false" publish='false' packageArgs="": helm-docs helm-schema-install
   #!/bin/bash
@@ -195,13 +195,7 @@ release:
   set -euo pipefail
   just helm-all "true"
 
-  rm -rf /tmp/chart-releaser
-  git clone --branch=v1.7.0 https://github.com/helm/chart-releaser.git /tmp/chart-releaser
-  pushd /tmp/chart-releaser
-  go build -o cr ./... 
-  popd
-
-  /tmp/chart-releaser/cr/cr upload \
+  cr upload \
     --config {{justfile_directory()}}/cr.yaml \
     --token ${GITHUB_TOKEN} \
     --skip-existing \
