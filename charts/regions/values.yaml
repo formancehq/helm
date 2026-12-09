@@ -87,11 +87,10 @@ operator:
   operator-crds:
     create: false
 
-# Pin both image tags to the ledger-operator chart release (Ledger images are gated by operator release).
-# Keep explicit release tags until the upstream chart defaults are versioned.
+# Install the RC.6 Operator before advancing Ledger clusters from RC.5.
 ledger-operator:
   image:
-    tag: "v3.0.0-rc.5"
+    tag: "v3.0.0-rc.6"
 
   ledgerImage:
     tag: "v3.0.0-rc.5"
