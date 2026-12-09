@@ -1,6 +1,6 @@
 # Formance regions Helm chart
 
-![Version: 3.30.0](https://img.shields.io/badge/Version-3.30.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: latest](https://img.shields.io/badge/AppVersion-latest-informational?style=flat-square)
+![Version: 3.31.0](https://img.shields.io/badge/Version-3.31.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: latest](https://img.shields.io/badge/AppVersion-latest-informational?style=flat-square)
 Formance Private Regions Helm Chart
 
 ## Requirements
@@ -25,9 +25,13 @@ Formance Private Regions Helm Chart
 
 ## Migration
 
+#### Ledger image v3.0.0-rc.6 (regions 3.31.0)
+
+The default Ledger image and the `v4.0-beta` Stack profile now select RC.6. Deploy regions 3.30.0 first to install the RC.6 Operator. Plan a full stop for each RC.5 cluster before advancing its image. To defer the transition, keep `ledger-operator.ledgerImage.tag` and `versions.files.v4.0-beta.ledger` pinned to `v3.0.0-rc.5` and retain any per-cluster RC.5 image pins. Follow the [RC.6 upgrade notes](https://github.com/formancehq/ledger/releases/tag/v3.0.0-rc.6#upgrade-notes) before changing those pins.
+
 #### Ledger Operator v3.0.0-rc.6 (regions 3.30.0)
 
-Install the RC.6 Operator before upgrading Ledger clusters. The default Ledger image and the `v4.0-beta` Stack profile still use RC.5. Schedule downtime for each cluster before advancing it to RC.6. Drain all RC.5 voters, keep their WAL and data volumes, and stop all RC.5 servers before starting any RC.6 server. Finish active restores before the upgrade because RC.6 removes `RestoreService.ValidateRestore`. Keep a verified RC.5 recovery point. See the [Ledger upgrade notes](https://github.com/formancehq/ledger/releases/tag/v3.0.0-rc.6#upgrade-notes).
+Install the RC.6 Operator before upgrading Ledger clusters. In regions 3.30.0, the default Ledger image and the `v4.0-beta` Stack profile still use RC.5. Schedule downtime for each cluster before advancing it to RC.6. Drain all RC.5 voters, keep their WAL and data volumes, and stop all RC.5 servers before starting any RC.6 server. Finish active restores before the upgrade because RC.6 removes `RestoreService.ValidateRestore`. Keep a verified RC.5 recovery point. See the [Ledger upgrade notes](https://github.com/formancehq/ledger/releases/tag/v3.0.0-rc.6#upgrade-notes).
 
 #### Ledger image v3.0.0-rc.5 (regions 3.29.0)
 
@@ -120,7 +124,7 @@ Then configure it through the `global.licence.token` and `global.licence.cluster
 | agent.server.tls.insecureSkipVerify | bool | `true` |  |
 | fullnameOverride | string | `""` |  |
 | ledger-operator.image.tag | string | `"v3.0.0-rc.6"` |  |
-| ledger-operator.ledgerImage.tag | string | `"v3.0.0-rc.5"` |  |
+| ledger-operator.ledgerImage.tag | string | `"v3.0.0-rc.6"` |  |
 | nameOverride | string | `""` |  |
 | operator.fullnameOverride | string | `"operator"` |  |
 | operator.image.repository | string | `"ghcr.io/formancehq/operator"` |  |
@@ -197,7 +201,7 @@ Then configure it through the `global.licence.token` and `global.licence.cluster
 | versions.files."v4.0-beta".auth | string | `"v2.6.3"` |  |
 | versions.files."v4.0-beta".connectivity | string | `"v1.0.0-beta.6"` |  |
 | versions.files."v4.0-beta".gateway | string | `"v2.5.0"` |  |
-| versions.files."v4.0-beta".ledger | string | `"v3.0.0-rc.5"` |  |
+| versions.files."v4.0-beta".ledger | string | `"v3.0.0-rc.6"` |  |
 | versions.files."v4.0-beta".stargate | string | `"v2.2.4"` |  |
 | versions.files.default.auth | string | `"v0.4.4"` |  |
 | versions.files.default.gateway | string | `"v2.0.18"` |  |

@@ -87,13 +87,13 @@ operator:
   operator-crds:
     create: false
 
-# Install the RC.6 Operator before advancing Ledger clusters from RC.5.
+# The Ledger image and Operator follow the ledger-operator chart release.
 ledger-operator:
   image:
     tag: "v3.0.0-rc.6"
 
   ledgerImage:
-    tag: "v3.0.0-rc.5"
+    tag: "v3.0.0-rc.6"
 
 agent:
   enabled: false
@@ -201,7 +201,7 @@ versions:
       auth: v2.6.3
       connectivity: v1.0.0-beta.6
       gateway: v2.5.0
-      ledger: v3.0.0-rc.5
+      ledger: v3.0.0-rc.6
       stargate: v2.2.4
 
 settings: {}
