@@ -1,6 +1,6 @@
 # formance
 
-![Version: 3.28.0](https://img.shields.io/badge/Version-3.28.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: latest](https://img.shields.io/badge/AppVersion-latest-informational?style=flat-square)
+![Version: 3.29.0](https://img.shields.io/badge/Version-3.29.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: latest](https://img.shields.io/badge/AppVersion-latest-informational?style=flat-square)
 
 Formance Platform - Unified Helm Chart
 
@@ -904,7 +904,7 @@ Kubernetes: `>=1.14.0-0`
 | regions.versions.files."v3.0".webhooks | string | `"v2.4.1"` |  |
 | regions.versions.files."v3.1".auth | string | `"v2.6.3"` |  |
 | regions.versions.files."v3.1".gateway | string | `"v2.3.1"` |  |
-| regions.versions.files."v3.1".ledger | string | `"v2.3.24"` |  |
+| regions.versions.files."v3.1".ledger | string | `"v2.3.25"` |  |
 | regions.versions.files."v3.1".orchestration | string | `"v2.4.1"` |  |
 | regions.versions.files."v3.1".payments | string | `"v3.0.19"` |  |
 | regions.versions.files."v3.1".reconciliation | string | `"v2.3.1"` |  |
@@ -913,7 +913,7 @@ Kubernetes: `>=1.14.0-0`
 | regions.versions.files."v3.1".webhooks | string | `"v2.4.1"` |  |
 | regions.versions.files."v3.2".auth | string | `"v2.6.3"` |  |
 | regions.versions.files."v3.2".gateway | string | `"v2.5.0"` |  |
-| regions.versions.files."v3.2".ledger | string | `"v2.4.18"` |  |
+| regions.versions.files."v3.2".ledger | string | `"v2.4.19"` |  |
 | regions.versions.files."v3.2".mcp | string | `"v0.3.0"` |  |
 | regions.versions.files."v3.2".orchestration | string | `"v2.7.1"` |  |
 | regions.versions.files."v3.2".payments | string | `"v3.4.9"` |  |
