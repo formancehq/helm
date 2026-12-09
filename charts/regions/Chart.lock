@@ -4,7 +4,7 @@ dependencies:
   version: 2.17.0
 - name: operator
   repository: oci://ghcr.io/formancehq/helm
-  version: 3.21.2
+  version: 3.22.0
 - name: ledger-operator
   repository: oci://ghcr.io/formancehq/helm
   version: 3.0.0-rc.6
@@ -14,5 +14,5 @@ dependencies:
 - name: core
   repository: file://../core
   version: 1.6.0
-digest: sha256:282516034b44f0ce6117dea1d84a183812503ef5b16cd13716fbb0e10ffaa9ff
-generated: "2026-12-09T08:23:07.172799+01:00"
+digest: sha256:655766c609bf816640f2fef991930f27cb5184b33bf4e9f4dbe7751031b83dca
+generated: "2026-12-09T13:31:15.17884481+01:00"
