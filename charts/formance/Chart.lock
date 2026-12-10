@@ -7,6 +7,6 @@ dependencies:
   version: 3.32.0
 - name: cloudprem
   repository: file://../cloudprem
-  version: 6.17.0
-digest: sha256:b9a2493884a79be4a10910fef2c6944135d4ee23cdf85a65ec8c1679b5b640c3
-generated: "2026-12-10T09:43:44.72699+01:00"
+  version: 6.18.0
+digest: sha256:65800b7cae40e397c14265c64df71fdb85a6b9eb978bc69c15de9764ee8a927d
+generated: "2026-12-10T10:06:32.305325+01:00"
