@@ -4,7 +4,7 @@ set positional-arguments
 default:
   @just --list
 
-pre-commit: helm-all test-signing-key test-membership-admin test-topology-spread-constraints test-portal-migration-env test-ledger-ui-migration-env test-console-v3-migration-env test-stargate-volumes template-readme
+pre-commit: helm-all test-signing-key test-membership-admin test-topology-spread-constraints test-portal-migration-env test-ledger-ui-migration-env test-console-v3-migration-env test-console-migration-env test-stargate-volumes template-readme
 pc: pre-commit
 
 # Render-only fixtures reference a synthetic Secret; deployed defaults stay empty.
@@ -28,6 +28,9 @@ test-ledger-ui-migration-env:
 
 test-console-v3-migration-env:
   bash tests/console-v3-migration-env.sh
+
+test-console-migration-env:
+  bash tests/console-migration-env.sh
 
 test-stargate-volumes:
   bash tests/stargate-volumes.sh

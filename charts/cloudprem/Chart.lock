@@ -16,6 +16,6 @@ dependencies:
   version: 0.2.0
 - name: console
   repository: file://../console
-  version: 0.1.0
-digest: sha256:494f5a3e62efd388f225e982d9de60e05c8712a86b09766d07dd9124a01a9acf
-generated: "2026-12-10T09:43:43.773189+01:00"
+  version: 0.2.0
+digest: sha256:4d7ca630b64c9913d965b2f8ef0cc5502a9cf9e8d0dfba8e5ec433cc5b2ceed0
+generated: "2026-12-10T10:06:31.246035+01:00"
