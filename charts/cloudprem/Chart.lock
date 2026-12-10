@@ -10,12 +10,12 @@ dependencies:
   version: 5.6.0
 - name: console-v3
   repository: file://../console-v3
-  version: 5.6.0
+  version: 5.7.0
 - name: ledger-ui
   repository: file://../ledger-ui
   version: 0.2.0
 - name: console
   repository: file://../console
   version: 0.1.0
-digest: sha256:56a556644db22e2684abfb48fa686f6a801c742ff9e0cb814dcb9fd5a5f1f24c
-generated: "2026-12-02T12:42:34.985543052+01:00"
+digest: sha256:494f5a3e62efd388f225e982d9de60e05c8712a86b09766d07dd9124a01a9acf
+generated: "2026-12-10T09:43:43.773189+01:00"
