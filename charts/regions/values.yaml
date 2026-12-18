@@ -189,7 +189,7 @@ versions:
     v3.2:
       auth: v2.6.3
       gateway: v2.5.0
-      ledger: v2.4.18
+      ledger: v2.4.19
       mcp: v0.3.0 #deprecated: Do not enable this module.
       orchestration: v2.7.1
       payments: v3.4.9

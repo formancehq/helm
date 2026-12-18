@@ -1,7 +1,7 @@
 dependencies:
 - name: agent
   repository: file://../agent
-  version: 2.17.0
+  version: 2.18.0
 - name: operator
   repository: oci://ghcr.io/formancehq/helm
   version: 3.22.0
@@ -14,5 +14,5 @@ dependencies:
 - name: core
   repository: file://../core
   version: 1.6.0
-digest: sha256:655766c609bf816640f2fef991930f27cb5184b33bf4e9f4dbe7751031b83dca
-generated: "2026-12-09T13:31:15.17884481+01:00"
+digest: sha256:c96cf510df5c3f4d24e27efde2c80ed27eb510fa0747a09aa134435263275010
+generated: "2026-12-18T09:07:04.302597+01:00"
