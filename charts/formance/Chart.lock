@@ -1,12 +1,12 @@
 dependencies:
 - name: postgresql
   repository: oci://registry-1.docker.io/bitnamicharts
-  version: 18.12.33
+  version: 18.12.34
 - name: regions
   repository: file://../regions
-  version: 3.32.0
+  version: 3.33.0
 - name: cloudprem
   repository: file://../cloudprem
   version: 6.18.0
-digest: sha256:65800b7cae40e397c14265c64df71fdb85a6b9eb978bc69c15de9764ee8a927d
-generated: "2026-12-10T10:06:32.305325+01:00"
+digest: sha256:46d12b59dfe97a41147a9f597fe8f968f11531e960798de6ab91ad2443a3ea89
+generated: "2026-12-18T09:07:23.030988+01:00"
